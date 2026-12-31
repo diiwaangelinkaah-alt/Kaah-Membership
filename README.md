@@ -64,7 +64,7 @@ footer{text-align:center;padding:20px;color:#777}
 
 <script>
 const SUPABASE_URL = "https://cfagnolqwuonvysaqqqz.supabase.co";
-const SUPABASE_KEY = "GELI_PUBLISHABLE_KEY_HALKAN";
+const SUPABASE_KEY = "sb_publishable_xfNcEAwqUK6vaPpZBywzog_CQhyHvMo";
 
 const db = window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
 let currentUser = null;
